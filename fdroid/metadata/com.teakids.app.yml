@@ -13,9 +13,9 @@ RepoType: git
 Repo: https://github.com/alunoadsnoite/tea-mvp-childs.git
 
 Builds:
-  - versionName: 1.1.9
-    versionCode: 91
-    commit: 89018aa03c7bcc9975a1b88556cbb5033297eea0
+  - versionName: 1.1.10
+    versionCode: 101
+    commit: fb4135e5a0a0f7045f39299e844243d9b491a03f
     subdir: android/app
     sudo:
       - apt-get update
@@ -58,7 +58,6 @@ Builds:
       - node_modules/react-native/ReactAndroid/publish.gradle
       - node_modules/expo-keep-awake/android/build.gradle
       - node_modules/expo-font/android/build.gradle
-      - node_modules/expo-modules-autolinking/scripts/android/autolinking_implementation.gradle
       - node_modules/expo-constants/android/build.gradle
       - node_modules/expo-system-ui/android/build.gradle
     scandelete:
@@ -67,9 +66,9 @@ Builds:
     gradleprops:
       - reactNativeArchitectures=armeabi-v7a
 
-  - versionName: 1.1.9
-    versionCode: 92
-    commit: 89018aa03c7bcc9975a1b88556cbb5033297eea0
+  - versionName: 1.1.10
+    versionCode: 102
+    commit: fb4135e5a0a0f7045f39299e844243d9b491a03f
     subdir: android/app
     sudo:
       - apt-get update
@@ -112,7 +111,6 @@ Builds:
       - node_modules/react-native/ReactAndroid/publish.gradle
       - node_modules/expo-keep-awake/android/build.gradle
       - node_modules/expo-font/android/build.gradle
-      - node_modules/expo-modules-autolinking/scripts/android/autolinking_implementation.gradle
       - node_modules/expo-constants/android/build.gradle
       - node_modules/expo-system-ui/android/build.gradle
     scandelete:
@@ -121,9 +119,9 @@ Builds:
     gradleprops:
       - reactNativeArchitectures=arm64-v8a
 
-  - versionName: 1.1.9
-    versionCode: 93
-    commit: 89018aa03c7bcc9975a1b88556cbb5033297eea0
+  - versionName: 1.1.10
+    versionCode: 103
+    commit: fb4135e5a0a0f7045f39299e844243d9b491a03f
     subdir: android/app
     sudo:
       - apt-get update
@@ -166,7 +164,6 @@ Builds:
       - node_modules/react-native/ReactAndroid/publish.gradle
       - node_modules/expo-keep-awake/android/build.gradle
       - node_modules/expo-font/android/build.gradle
-      - node_modules/expo-modules-autolinking/scripts/android/autolinking_implementation.gradle
       - node_modules/expo-constants/android/build.gradle
       - node_modules/expo-system-ui/android/build.gradle
     scandelete:
@@ -175,9 +172,9 @@ Builds:
     gradleprops:
       - reactNativeArchitectures=x86
 
-  - versionName: 1.1.9
-    versionCode: 94
-    commit: 89018aa03c7bcc9975a1b88556cbb5033297eea0
+  - versionName: 1.1.10
+    versionCode: 104
+    commit: fb4135e5a0a0f7045f39299e844243d9b491a03f
     subdir: android/app
     sudo:
       - apt-get update
@@ -220,7 +217,6 @@ Builds:
       - node_modules/react-native/ReactAndroid/publish.gradle
       - node_modules/expo-keep-awake/android/build.gradle
       - node_modules/expo-font/android/build.gradle
-      - node_modules/expo-modules-autolinking/scripts/android/autolinking_implementation.gradle
       - node_modules/expo-constants/android/build.gradle
       - node_modules/expo-system-ui/android/build.gradle
     scandelete:
@@ -237,5 +233,5 @@ VercodeOperation:
   - 10 * %c + 3
   - 10 * %c + 4
 UpdateCheckData: app.json|"versionCode":\s*(\d+)|.|"version":\s*"([\d.]+)"
-CurrentVersion: 1.1.9
-CurrentVersionCode: 94
+CurrentVersion: 1.1.10
+CurrentVersionCode: 104

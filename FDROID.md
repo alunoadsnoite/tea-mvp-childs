@@ -1,5 +1,10 @@
 # Preparação para o F-Droid
 
+## Situação atual verificada em 15/11/2026
+
+O catálogo oficial oferece a versão **1.1.10**, códigos 101–104. A receita mantida neste repositório foi sincronizada com essa versão; o arquivo `com.teakids.app.yml` na raiz é a cópia local que já continha essa receita. A compilação/reprodutibilidade de versões futuras e a revisão funcional em tablet são etapas separadas da publicação atual.
+
+
 Aplicativo: TEA Kids (`com.teakids.app`). Licença do projeto: MIT; dependências mantêm suas próprias licenças.
 
 A inclusão no catálogo oficial depende da revisão dos mantenedores do F-Droid e de uma receita de compilação aprovada. Os arquivos em `fastlane/metadata/android/` fornecem as descrições e o ícone, em inglês e português do Brasil. As cinco capturas reais fornecidas pelo mantenedor ficam em `images/phoneScreenshots/`, na ordem: início, ajuda, rotinas, atividades para acalmar e contagem calma. A interface capturada está em português, inclusive nos metadados de fallback em inglês.

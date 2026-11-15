@@ -1,3 +1,7 @@
+# Reteste do tablet — estado atual (15/11/2026)
+
+O código local está na versão 1.1.10. Os resultados históricos abaixo cobrem versões anteriores; portanto, falta repetir no Samsung SM-X210, usando dados fictícios, os fluxos de acessibilidade e layout indicados para a versão atual. Não há registro de aprovação física da 1.1.10 neste arquivo.
+
 # Reteste da tela inicial (TAB01 / TAB02)
 
 A rolagem da 1.1.7 passou no reteste do Jyri nas oito combinações. O texto
